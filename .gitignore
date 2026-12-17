@@ -1,2 +1,9 @@
 /bin/
 *.class
+
+# Secrets: keep real values only in local .env files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
